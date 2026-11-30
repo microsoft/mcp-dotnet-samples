@@ -1580,6 +1580,10 @@
       "description": "Instructions for using LangChain with Python"
     },
     {
+      "filename": "legal-review-triggers.instructions.md",
+      "description": "Flag product and code changes that usually warrant review by a licensed lawyer before shipping, such as new AI providers, agent actions and payments, sensitive data, minors, tracking, and billing."
+    },
+    {
       "filename": "localization.instructions.md",
       "description": "Guidelines for localizing markdown documents"
     },
@@ -2823,6 +2827,26 @@
       "description": "Interactive, input-tool powered, task refinement workflow: interrogates scope, deliverables, constraints before carrying out the task; Requires the Joyride extension."
     },
     {
+      "filename": "flowstudio-power-apps-canvas-edit/SKILL.md",
+      "name": "flowstudio-power-apps-canvas-edit",
+      "description": "Build and change Power Apps canvas apps through FlowStudio MCP: create apps, add and restyle screens and controls, write Power Fx, build galleries, and connect Dataverse, SharePoint, connectors and flows, all as named edits the server checks. Load this skill when asked to: create an app, add or change a screen or control, write or fix a Power Fx formula, add a gallery or table, connect a data source or flow, fix a layout, or improve an app\u0027s quality score. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
+    },
+    {
+      "filename": "flowstudio-power-apps-canvas-mcp/SKILL.md",
+      "name": "flowstudio-power-apps-canvas-mcp",
+      "description": "Ground rules for Power Apps canvas apps through FlowStudio MCP: the canvas tools, edit sessions, draft versus live, and long calls and timeouts. Load this skill first for any canvas app work, before \u0060flowstudio-power-apps-canvas-read\u0060, \u0060flowstudio-power-apps-canvas-edit\u0060 or \u0060flowstudio-power-apps-canvas-ship\u0060, and when a canvas call behaves strangely: a timeout that may still have created something, a push stuck importing, a session that moved, or draft-versus-live confusion. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
+    },
+    {
+      "filename": "flowstudio-power-apps-canvas-read/SKILL.md",
+      "name": "flowstudio-power-apps-canvas-read",
+      "description": "Inspect, audit and diagnose Power Apps canvas apps through FlowStudio MCP: control trees, formulas, data sources and their columns, formula checks, a quality score, version diffs, and what the published app actually contains. Load this skill when asked to: find the formula or control behind a behavior, check formulas for errors, list data sources and columns, score an app\u0027s quality, compare versions, find when something broke, or confirm what users are running. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
+    },
+    {
+      "filename": "flowstudio-power-apps-canvas-ship/SKILL.md",
+      "name": "flowstudio-power-apps-canvas-ship",
+      "description": "Push and publish Power Apps canvas app changes through FlowStudio MCP, and get out of trouble: refused pushes, apps that call flows, damaged drafts and Power Apps Studio saving over your work. Load this skill when asked to: push or publish canvas app changes, recover from a push refused because the app moved, fix a push that fails on a deleted flow, spot a damaged draft or restore a good version, or work alongside an open Power Apps Studio session. Requires a FlowStudio MCP subscription; see https://mcp.flowstudio.app"
+    },
+    {
       "filename": "flowstudio-power-automate-build/SKILL.md",
       "name": "flowstudio-power-automate-build",
       "description": "Build, scaffold, and deploy Power Automate cloud flows using the FlowStudio MCP server. Your agent constructs flow definitions, wires connections, deploys, and tests \u2014 all via MCP without opening the portal. Load this skill when asked to: create a flow, build a new flow, deploy a flow definition, scaffold a Power Automate workflow, construct a flow JSON, update an existing flow\u0027s actions, patch a flow definition, add actions to a flow, wire up connections, or generate a workflow definition from scratch. Requires a FlowStudio MCP subscription \u2014 see https://mcp.flowstudio.app"
@@ -2835,7 +2859,7 @@
     {
       "filename": "flowstudio-power-automate-governance/SKILL.md",
       "name": "flowstudio-power-automate-governance",
-      "description": "Govern Power Automate flows and Power Apps at scale using the FlowStudio MCP cached store. Classify flows by business impact, detect orphaned resources, audit connector usage, enforce compliance standards, manage notification rules, and compute governance scores \u2014 all without Dataverse or the CoE Starter Kit. Load this skill when asked to: tag or classify flows, set business impact, assign ownership, detect orphans, audit connectors, check compliance, compute archive scores, manage notification rules, run a governance review, generate a compliance report, offboard a maker, or any task that involves writing governance metadata to flows. Requires a FlowStudio for Teams or MCP Pro\u002B subscription \u2014 see https://mcp.flowstudio.app"
+      "description": "Govern Power Automate flows and Power Apps at scale using the FlowStudio MCP cached store. Classify flows by business impact, detect orphaned resources, audit connector usage, enforce compliance standards, manage notification rules, and compute governance scores \u2014 all without Dataverse or the CoE Starter Kit. Load this skill when asked to: tag or classify flows, set business impact, assign ownership, detect orphans, audit connectors, check compliance, compute archive scores, manage notification rules, run a governance review, generate a compliance report, offboard a maker, or any task that involves writing governance metadata to flows. Requires an MCP Pro\u002B subscription \u2014 see https://mcp.flowstudio.app"
     },
     {
       "filename": "flowstudio-power-automate-mcp/SKILL.md",
@@ -2845,7 +2869,7 @@
     {
       "filename": "flowstudio-power-automate-monitoring/SKILL.md",
       "name": "flowstudio-power-automate-monitoring",
-      "description": "Pro\u002B subscription required. Tenant-wide Power Automate monitoring using the FlowStudio MCP cached store: failure rates, run-health trends, maker/app inventory, inactive owners, and compliance/health reports. Use only for aggregated tenant views. For one environment, one flow, run control, or root-cause debugging, use flowstudio-power-automate-mcp, flowstudio-power-automate-debug, or the server monitor-flow bundle. Requires FlowStudio for Teams or MCP Pro\u002B."
+      "description": "Pro\u002B subscription required. Tenant-wide Power Automate monitoring using the FlowStudio MCP cached store: failure rates, run-health trends, maker/app inventory, inactive owners, and compliance/health reports. Use only for aggregated tenant views. For one environment, one flow, run control, or root-cause debugging, use flowstudio-power-automate-mcp, flowstudio-power-automate-debug, or the server monitor-flow bundle. Requires MCP Pro\u002B."
     },
     {
       "filename": "fluentui-blazor/SKILL.md",
@@ -3087,6 +3111,11 @@
       "filename": "incident-postmortem/SKILL.md",
       "name": "incident-postmortem",
       "description": "Use when an outage, production incident, or significant service degradation has occurred and the team needs a blameless post-mortem / RCA document in the Google SRE format. Triggers on phrases like \u0022write a post-mortem\u0022, \u0022incident review\u0022, \u0022what went wrong\u0022, \u0022outage report\u0022, \u0022root cause analysis\u0022, \u0022RCA\u0022, or \u0022fishbone\u0022. Collects incident inputs from the user, uses a fishbone (Ishikawa) diagram to surface candidate causes, drills the strongest branches with 5 Whys, and produces typed action items. Outputs Markdown by default, with HTML, DOCX, or PDF on request."
+    },
+    {
+      "filename": "ingress-nginx-security-backport/SKILL.md",
+      "name": "ingress-nginx-security-backport",
+      "description": "Backport specific CVE fixes to a selected older Kubernetes ingress-nginx controller release, preparing a maintained fork and PR with a reproducible image build, CI integration tests, and an evidence-based confidence summary. Also use to verify an existing backport."
     },
     {
       "filename": "integrate-context-matic/SKILL.md",
