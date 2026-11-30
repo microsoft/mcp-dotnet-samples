@@ -418,13 +418,13 @@
       "filename": "gem-debugger.agent.md",
       "description": "Root-cause analysis, stack trace diagnosis, regression bisection, error reproduction.",
       "name": "gem-debugger",
-      "argument-hint": "Enter plan_id, task_id, task_definition, and role-scoped config_snapshot."
+      "argument-hint": "Enter plan_id, task_id, task_definition, failure_context, and role-scoped config_snapshot."
     },
     {
       "filename": "gem-devops.agent.md",
       "description": "Infrastructure deployment, CI/CD pipelines, container management.",
       "name": "gem-devops",
-      "argument-hint": "Enter plan_id, task_id, task_definition, and role-scoped config_snapshot."
+      "argument-hint": "Enter plan_id, task_id, task_definition, requires_approval, devops_security_sensitive, and role-scoped config_snapshot."
     },
     {
       "filename": "gem-documentation-writer.agent.md",
@@ -472,7 +472,7 @@
       "filename": "gem-skill-creator.agent.md",
       "description": "Creates portable Agent Skills from verified reusable patterns. Use when packaging a successful workflow as a skills.sh-compatible SKILL.md.",
       "name": "gem-skill-creator",
-      "argument-hint": "Enter plan_id, task_id, task_definition, and role-scoped config_snapshot."
+      "argument-hint": "Enter plan_id, task_id, task_definition, target_root, and role-scoped config_snapshot."
     },
     {
       "filename": "gilfoyle.agent.md",
@@ -1130,8 +1130,8 @@
     },
     {
       "filename": "typescript-mcp-expert.agent.md",
-      "description": "Expert assistant for developing Model Context Protocol (MCP) servers in TypeScript",
-      "name": "TypeScript MCP Server Expert"
+      "description": "Expert assistant that helps developers build Model Context Protocol (MCP) servers in TypeScript with the MCP TypeScript SDK 2.x",
+      "name": "TypeScript MCP Expert"
     },
     {
       "filename": "vuejs-expert.agent.md",
@@ -1930,7 +1930,7 @@
     },
     {
       "filename": "typescript-mcp-server.instructions.md",
-      "description": "Instructions for building Model Context Protocol (MCP) servers using the TypeScript SDK"
+      "description": "Instructions to build Model Context Protocol (MCP) servers in TypeScript with the MCP TypeScript SDK 2.x"
     },
     {
       "filename": "typespec-m365-copilot.instructions.md",
@@ -3094,6 +3094,11 @@
       "description": "Discovers and integrates third-party APIs using the context-matic MCP server. Uses \u0060fetch_api\u0060 to find available API SDKs, \u0060ask\u0060 for integration guidance, \u0060model_search\u0060 and \u0060endpoint_search\u0060 for SDK details. Use when the user asks to integrate a third-party API, add an API client, implement features with an external API, or work with any third-party API or SDK."
     },
     {
+      "filename": "intent-drift/SKILL.md",
+      "name": "intent-drift",
+      "description": "Use when the user asks whether current work still matches the original request, or when an agent has made several edits and is about to continue. Compares the working-tree diff against the stated request and lists out-of-scope changes before more edits are made."
+    },
+    {
       "filename": "issue-fields-migration/SKILL.md",
       "name": "issue-fields-migration",
       "description": "Bulk-migrate metadata to GitHub issue fields from two sources: repo labels (e.g. priority labels to a Priority field) and Project V2 fields. Use when users say \u0022migrate my labels to issue fields\u0022, \u0022migrate project fields to issue fields\u0022, \u0022convert labels to issue fields\u0022, \u0022copy project field values to issue fields\u0022, or ask about adopting issue fields. Issue fields are org-level typed metadata (single select, text, number, date) that replace label-based workarounds with structured, searchable, cross-repo fields."
@@ -4158,7 +4163,7 @@
     {
       "filename": "typescript-mcp-server-generator/SKILL.md",
       "name": "typescript-mcp-server-generator",
-      "description": "Generate a complete MCP server project in TypeScript using the MCP TypeScript SDK v2 (@modelcontextprotocol/server) with tools, resources, and proper configuration"
+      "description": "Use this skill when the user wants to create a new Model Context Protocol (MCP) server in TypeScript or Node.js. Also use it to expose TypeScript code, an API, or a database to AI clients as MCP tools. The skill makes an npm project with the MCP TypeScript SDK 2.x, Vitest tests, and client configuration. Do not use it for an MCP client or for a server in another language."
     },
     {
       "filename": "typespec-api-operations/SKILL.md",
