@@ -1156,6 +1156,11 @@
   ],
   "hooks": [
     {
+      "filename": "activity-log/README.md",
+      "name": "Activity Log",
+      "description": "Quietly reminds Copilot to log commits, pushes, PR creations, CI runs, and optional doc edits or milestones to a local JSONL activity log"
+    },
+    {
       "filename": "attester-import-check/README.md",
       "name": "Attester Import Check",
       "description": "Verifies PyPI and npm package names against the attester.dev existence oracle before the Copilot coding agent writes them into code, blocking hallucinated dependencies"
@@ -1994,6 +1999,11 @@
       "name": "acreadiness-policy",
       "description": "Help the user pick, write, or apply an AgentRC policy. Policies customise readiness scoring by disabling irrelevant checks, overriding impact/level, setting pass-rate thresholds, or chaining org baselines with team overrides. Use when the user asks about strict mode, AI-only scoring, custom weights, CI gating, or wants org-wide standardisation.",
       "argument-hint": "[show | new \u003Cname\u003E | apply \u003Cpath-or-pkg\u003E] \u2014 e.g. /acreadiness-policy show, /acreadiness-policy new strict-frontend"
+    },
+    {
+      "filename": "activity-log/SKILL.md",
+      "name": "activity-log",
+      "description": "Append structured events to a local append-only JSONL activity log (~/.copilot/activity-log.jsonl). Use after creating a pull request, committing or pushing code, triggering CI workflows, or when the user asks to log meaningful work, decisions, or findings."
     },
     {
       "filename": "ad-campaign-analyzer/SKILL.md",
@@ -3635,6 +3645,12 @@
       "filename": "power-bi-report-design-consultation/SKILL.md",
       "name": "power-bi-report-design-consultation",
       "description": "Power BI report visualization design prompt for creating effective, user-friendly, and accessible reports with optimal chart selection and layout design."
+    },
+    {
+      "filename": "power-platform-alm-review/SKILL.md",
+      "name": "power-platform-alm-review",
+      "description": "Review a source-controlled Microsoft Power Platform solution (Dataverse solution unpacked with pac CLI / SolutionPackager, Dataverse Git integration YAML, or an exported solution .zip) for ALM and deployment readiness. Finds problems with environment variables, connection references, missing and unmanaged dependencies, hard-coded environment URLs and IDs, solution layering, configuration separation, Dev/Test/Prod assumptions, deployment settings, CI/CD pipelines (Azure DevOps Power Platform Build Tools, GitHub powerplatform-actions, pac) and committed secrets. Produces a prioritized ALM REVIEW report with deployment blockers, environment-specific dependencies and remediation steps. Use when asked to review, audit or check a Power Apps, Power Automate, Copilot Studio or Dataverse solution, its pipeline or its deployment settings before promoting it to Test or Production.",
+      "argument-hint": "[path to a solution folder, exported .zip, or folder of .zip files]"
     },
     {
       "filename": "power-platform-architect/SKILL.md",
