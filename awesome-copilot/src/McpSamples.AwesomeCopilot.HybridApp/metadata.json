@@ -38,7 +38,7 @@
     {
       "filename": "adobe-creative-cloud.agent.md",
       "name": "Adobe Creative Cloud",
-      "description": "Expert technical artist for Adobe Creative Cloud: picks the right app or combination of apps (Illustrator, Photoshop, InDesign, After Effects, and more), knows Creative Cloud storage (cloud documents, Projects, Libraries, Stock, local files), moving work off discontinued apps, and how each app is extended (scripts, CEP extensions, UXP and C\u002B\u002B plug-ins, MCP servers). Leads the adobe-illustrator-scripting and adobe-illustrator-integrations skills for Illustrator scripts, extensions, plug-ins, automation, and asset management."
+      "description": "Expert technical artist for Adobe Creative Cloud: picks the right app or combination of apps (Illustrator, Photoshop, InDesign, After Effects, and more), knows Creative Cloud storage (cloud documents, Projects, Libraries, Stock, local files), moving work off discontinued apps, and how each app is extended (scripts, CEP extensions, UXP and C\u002B\u002B plug-ins, MCP servers). Leads the adobe-illustrator-scripting and adobe-illustrator-integrations skills for Illustrator scripts, extensions, plug-ins, automation, and asset management, and the adobe-after-effects-scripting and adobe-after-effects-integrations skills for After Effects scripts, expressions, panels, plugins, automation, and renders."
     },
     {
       "filename": "adr-generator.agent.md",
@@ -2004,6 +2004,16 @@
       "filename": "add-educational-comments/SKILL.md",
       "name": "add-educational-comments",
       "description": "Add educational comments to the file specified, or prompt asking for file to comment if one is not provided."
+    },
+    {
+      "filename": "adobe-after-effects-integrations/SKILL.md",
+      "name": "adobe-after-effects-integrations",
+      "description": "Build, package, install and debug components that run beside or inside Adobe After Effects, and choose between them. Covers CEP extension panels (CSXS/manifest.xml, CSInterface.evalScript, Node.js in a panel, .debug files, PlayerDebugMode, ZXP signing and UPIA installs, and CEP\u0027s retirement schedule), UXP plugins (After Effects beta from 27.0), C\u002B\u002B effect, AEGP and AEIO plugins on the After Effects SDK (PiPL, entry points, Multi-Frame Rendering, SmartFX, GPU, AEGP_ExecuteScript, idle hooks), and MCP servers or other bridges that let an AI agent, a pipeline or another application drive After Effects (command-line scripts, file mailboxes polled with app.scheduleTask, loopback servers in a CEP panel, AEGP sockets). Use when deciding how an outside program reaches After Effects, or when building, installing or fixing one of these components. For the ExtendScript or expressions such a component runs inside After Effects, use adobe-after-effects-scripting."
+    },
+    {
+      "filename": "adobe-after-effects-scripting/SKILL.md",
+      "name": "adobe-after-effects-scripting",
+      "description": "Automate Adobe After Effects and write, edit, debug or review its scripts and expressions. Covers ExtendScript (.jsx, .jsxbin) and its ECMAScript 3 limits, the object model (app, project, items, folders, compositions, layers, properties, keyframes, effects, text), undo groups, the render queue and the hand-off to Adobe Media Encoder, ScriptUI panels, the Scripts, ScriptUI Panels, Startup and Shutdown folders, running a script from outside with AfterFX.exe -r and -s or AppleScript DoScriptFile, rendering with aerender, and expressions on both expression engines. Use for any code that After Effects itself runs. For CEP or UXP panels, C\u002B\u002B SDK plugins, or an MCP server or other bridge that drives After Effects from another process, use adobe-after-effects-integrations instead; the ExtendScript such a component sends into After Effects is still this skill."
     },
     {
       "filename": "adobe-illustrator-integrations/SKILL.md",
