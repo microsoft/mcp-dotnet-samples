@@ -4311,6 +4311,11 @@
       "description": "This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like \u0022review website design\u0022, \u0022check the UI\u0022, \u0022fix the layout\u0022, \u0022find design problems\u0022. Detects issues with responsive design, accessibility, visual consistency, and layout breakage, then performs fixes at the source code level."
     },
     {
+      "filename": "web-performance-investigation/SKILL.md",
+      "name": "web-performance-investigation",
+      "description": "Audit web performance experiments and choose a first optimization from traces. Use for matched control and treatment runs, startup and readiness critical paths, Web Vitals tradeoffs, or lazy-loading decisions. Distinguishes causal evidence from release or smoke comparisons. Not a tool-specific guide to capturing traces."
+    },
+    {
       "filename": "webapp-testing/SKILL.md",
       "name": "webapp-testing",
       "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
