@@ -2492,6 +2492,12 @@
       "description": "Use Copilot Spaces to provide project-specific context to conversations. Use this skill when users mention a \u0022Copilot space\u0022, want to load context from a shared knowledge base, discover available spaces, or ask questions grounded in curated project documentation, code, and instructions."
     },
     {
+      "filename": "copilot-studio-agent-review/SKILL.md",
+      "name": "copilot-studio-agent-review",
+      "description": "Review a Microsoft Copilot Studio agent before it goes to production: an exported solution .zip, an unpacked solution (pac CLI / SolutionPackager XML or Dataverse Git integration YAML) or a Copilot Studio VS Code extension clone (*.mcs.yml). Finds security risks (no authentication, maker credentials, hard-coded keys, exposed user tokens, plain HTTP, lowered content moderation, multi-tenant access, web search, custom MCP servers), grounding and instruction problems, generative-orchestration quality issues (missing, misplaced or duplicate descriptions, too many tools, trigger phrase problems), broken references (missing topics, flows and connection references, unknown global variables), reliability gaps (error details shown to users, no hand-off, redirect loops) and environment-specific values. Produces a prioritized AGENT REVIEW report with Microsoft Learn references. Use when asked to review, audit, harden or check a Copilot Studio agent, its topics, tools or knowledge, or whether it is ready to publish.",
+      "argument-hint": "[path to an agent solution .zip, an unpacked solution folder, or a Copilot Studio clone folder]"
+    },
+    {
       "filename": "copilot-usage-metrics/SKILL.md",
       "name": "copilot-usage-metrics",
       "description": "Retrieve and display GitHub Copilot usage metrics for organizations and enterprises using the GitHub CLI and REST API."
@@ -4318,7 +4324,7 @@
     {
       "filename": "webapp-testing/SKILL.md",
       "name": "webapp-testing",
-      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
+      "description": "Use this skill to verify a change in a local web app and to diagnose a broken or blank page. The skill opens the app in a real browser. It collects console errors, failed requests, and screenshots as evidence. Then it finds the cause in the code and confirms the fix. Use it when the user asks if a UI change works or reports a UI bug, a blank page, console errors, or failed requests. Do not use it to write a committed test suite, unit tests, API tests, or native mobile tests."
     },
     {
       "filename": "webmcpify/SKILL.md",
