@@ -2627,6 +2627,11 @@
       "description": "Find and fix flake-prone anti-patterns in an existing Cypress suite, and APIs removed in Cypress 12 to 16. Bundles a zero-dependency scanner for fixed cy.wait() delays, assigned command return values, async/await, force: true, chaining after actions, one-shot expect() inside .then(), conditional testing, and removed APIs such as Cypress.env(), cy.exec(), cy.server()/cy.route(). Use when asked to fix flaky Cypress tests, remove cy.wait, stabilize or harden a Cypress suite, audit Cypress specs, debug \u0022detached from the DOM\u0022 errors, or prepare an upgrade to Cypress 15 or 16."
     },
     {
+      "filename": "d2-erd-to-entities/SKILL.md",
+      "name": "d2-erd-to-entities",
+      "description": "Convert a D2 (.d2) database/ER diagram into C# Entity Framework Core entities and create them in the project. Use when the user supplies a D2 ERD (sql_table shapes) and wants EF Core entity classes, configurations, DbContext updates, or migrations generated from it. Inverse of efcore-d2-db-diagram."
+    },
+    {
       "filename": "d365-solution-blueprint/SKILL.md",
       "name": "d365-solution-blueprint",
       "description": "Authors a Dynamics 365 Finance and Supply Chain Management Solution Blueprint from scratch through a structured, section-by-section architect interview, establishing scope, target operating model, application and data architecture, integration landscape, migration strategy, security model, ALM, testing, deployment, and support approach, with a decision log capturing rationale and rejected alternatives. Use when the user wants to create D365 implementation architecture documentation, start a D365 implementation, design the architecture, prepare a Solution Blueprint, or identify the architectural decisions the programme must make. Do not use for critique of an existing design; that is a review task rather than blueprint authoring."
