@@ -2366,6 +2366,11 @@
       "description": "Expert-level browser automation, debugging, and performance analysis using Chrome DevTools MCP. Use for interacting with web pages, capturing screenshots, analyzing network traffic, and profiling performance."
     },
     {
+      "filename": "chromium-tab-visibility/SKILL.md",
+      "name": "chromium-tab-visibility",
+      "description": "Diagnose missing visibilitychange events when a Chromium tab goes into the background, especially when a Playwright test behaves differently from the browser desktop. Use for background polling, media pause and resume, or page lifecycle tests."
+    },
+    {
       "filename": "cli-mastery/SKILL.md",
       "name": "cli-mastery",
       "description": "Interactive training for the GitHub Copilot CLI. Guided lessons, quizzes, scenario challenges, and a full reference covering slash commands, shortcuts, modes, agents, skills, MCP, and configuration. Say \u0022cliexpert\u0022 to start."
