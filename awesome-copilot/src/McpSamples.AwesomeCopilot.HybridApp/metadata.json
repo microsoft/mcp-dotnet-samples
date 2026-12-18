@@ -3880,6 +3880,11 @@
       "description": "Rebase the currently checked out feature branch onto the latest upstream default branch. Use when asked to update a branch with main or master, rebase the current branch onto the default branch, or sync a feature branch before review. Detects whether the repository uses main or master and guides safe conflict handling."
     },
     {
+      "filename": "receipts/SKILL.md",
+      "name": "receipts",
+      "description": "Evidence-based completion receipts and living RECEIPTS.md ledgers for coding projects. Activate when asked how done, far along, ship-ready, or percentage-complete a project/app/milestone is, how many agent-hours/time is left, to review/rate or honestly assess repo readiness, to update RECEIPTS.md, or when evaluating a milestone/release done claim. Do NOT activate for PR/diff code reviews, single-file critiques, writing reviews, or routine single-task completions\u2014even when RECEIPTS.md exists."
+    },
+    {
       "filename": "refactor-method-complexity-reduce/SKILL.md",
       "name": "refactor-method-complexity-reduce",
       "description": "Refactor given method \u0060${input:methodName}\u0060 to reduce its cognitive complexity to \u0060${input:complexityThreshold}\u0060 or below, by extracting helper methods."
