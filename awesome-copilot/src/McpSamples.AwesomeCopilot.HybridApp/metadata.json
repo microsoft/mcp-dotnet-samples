@@ -1971,6 +1971,11 @@
   "prompts": [],
   "skills": [
     {
+      "filename": "3d-printing/SKILL.md",
+      "name": "3d-printing",
+      "description": "Design 3D-printable parts and assemblies, and model them in FreeCAD, Blender, SketchUp, SOLIDWORKS, Autodesk Inventor, Rhino, OpenSCAD, or other CAD software. Use when asked to model a part for printing; size clearances for parts that assemble or move right off the print bed; add clearance holes, tapped or printed threads, heat-set inserts, nut traps, or screw bosses for UNC, UNF, or ISO metric fasteners; export STL, 3MF, or STEP; check a mesh; slice one or more models into a print-ready G-code file with a slicer command line; set up, reach, or upload to a print host such as OctoPrint, or Klipper with Moonraker, Mainsail, or Fluidd; or choose a printer, slicer, material, or process (FDM, resin, SLS, metal). Also covers molded plastic part features (nominal wall, ribs, gussets, bosses, snap fits, doghouses, locators, clip towers) and taking printed prototypes to injection molding, metal, or ceramic production. Bundles STL models of common molded features from consumer products and electronics."
+    },
+    {
       "filename": "acquire-codebase-knowledge/SKILL.md",
       "name": "acquire-codebase-knowledge",
       "description": "Use this skill when the user explicitly asks to map, document, or onboard into an existing codebase. Trigger for prompts like \u0022map this codebase\u0022, \u0022document this architecture\u0022, \u0022onboard me to this repo\u0022, or \u0022create codebase docs\u0022. Do not trigger for routine feature implementation, bug fixes, or narrow code edits unless the user asks for repository-level discovery.",
